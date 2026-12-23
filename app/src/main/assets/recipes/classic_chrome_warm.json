@@ -1,0 +1,16 @@
+{
+  "id": "classic_chrome_warm",
+  "name": "Classic Chrome Warm",
+  "description": "muted warm, soft",
+  "exposureBiasEv": -0.3,
+  "wbTempShift": 2,
+  "wbTintShift": -4,
+  "dynamicRange": 200,
+  "highlightTone": -1.0,
+  "shadowTone": 1.0,
+  "saturation": -0.15,
+  "chromaRolloff": 0.35,
+  "grainStrength": 0.0,
+  "grainSize": 0.35,
+  "vignette": 0.0
+}

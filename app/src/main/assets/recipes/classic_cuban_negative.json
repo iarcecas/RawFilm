@@ -1,0 +1,21 @@
+{
+  "id": "classic_cuban_negative",
+  "name": "Classic Cuban Negative",
+  "description": "deep amber, gritty",
+  "colorProfile": "classic_negative",
+  "wbKelvin": 0,
+  "exposureBiasEv": -0.2,
+  "wbTempShift": 4,
+  "wbTintShift": -5,
+  "greenTint": 0.0,
+  "dynamicRange": 400,
+  "highlightTone": -2.0,
+  "shadowTone": 1.0,
+  "saturation": 0.38,
+  "chromaRolloff": 0.65,
+  "clarity": -4.0,
+  "sharpness": -1.0,
+  "grainStrength": 0.0,
+  "grainSize": 0.80,
+  "vignette": 0.0
+}

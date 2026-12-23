@@ -1,0 +1,21 @@
+{
+  "id": "kodachrome_64",
+  "name": "Kodachrome 64",
+  "description": "punchy reds, crisp",
+  "colorProfile": "classic_chrome",
+  "wbKelvin": 5500,
+  "exposureBiasEv": 0.0,
+  "wbTempShift": 2,
+  "wbTintShift": -4,
+  "greenTint": 0.0,
+  "dynamicRange": 200,
+  "highlightTone": 0.5,
+  "shadowTone": 1.0,
+  "saturation": 0.20,
+  "chromaRolloff": 0.40,
+  "clarity": 2.0,
+  "sharpness": 1.0,
+  "grainStrength": 0.0,
+  "grainSize": 0.25,
+  "vignette": 0.0
+}

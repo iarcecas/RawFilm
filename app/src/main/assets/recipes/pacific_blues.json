@@ -1,0 +1,21 @@
+{
+  "id": "pacific_blues",
+  "name": "Pacific Blues",
+  "description": "coastal teal, high contrast",
+  "colorProfile": "classic_negative",
+  "wbKelvin": 5800,
+  "exposureBiasEv": -0.1,
+  "wbTempShift": 1,
+  "wbTintShift": -3,
+  "greenTint": 0.0,
+  "dynamicRange": 400,
+  "highlightTone": -2.0,
+  "shadowTone": 3.0,
+  "saturation": 0.40,
+  "chromaRolloff": 0.60,
+  "clarity": -3.0,
+  "sharpness": -2.0,
+  "grainStrength": 0.0,
+  "grainSize": 0.80,
+  "vignette": 0.0
+}

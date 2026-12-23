@@ -1,0 +1,21 @@
+{
+  "id": "kodak_portra_400_v2",
+  "name": "Kodak Portra 400 v2",
+  "description": "airy, warm green tones",
+  "colorProfile": "classic_chrome",
+  "wbKelvin": 5200,
+  "exposureBiasEv": 0.5,
+  "wbTempShift": 1,
+  "wbTintShift": -6,
+  "greenTint": 0.09,
+  "dynamicRange": 400,
+  "highlightTone": 0.0,
+  "shadowTone": -2.0,
+  "saturation": 0.18,
+  "chromaRolloff": 0.30,
+  "clarity": -2.0,
+  "sharpness": -2.0,
+  "grainStrength": 0.0,
+  "grainSize": 0.25,
+  "vignette": 0.0
+}
